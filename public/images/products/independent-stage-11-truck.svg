@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
+  <rect width="640" height="320" rx="40" fill="#fff"/>
+  <rect x="72" y="150" width="496" height="24" rx="12" fill="#747b84"/>
+  <rect x="278" y="98" width="84" height="120" rx="18" fill="#d2d8dd" stroke="#6e7580" stroke-width="10"/>
+  <path d="M230 160h180" stroke="#b8bec5" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="118" cy="162" r="22" fill="#111"/>
+  <circle cx="522" cy="162" r="22" fill="#111"/>
+  <text x="320" y="270" font-size="34" text-anchor="middle" fill="#c92524" font-family="Arial Black, Arial">INDEPENDENT</text>
+</svg>

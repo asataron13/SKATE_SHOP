@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" rx="28" fill="#18181b"/>
+  <rect x="24" y="84" width="272" height="152" rx="16" fill="#232323"/>
+  <rect x="44" y="130" width="232" height="60" rx="10" fill="#f97316"/>
+  <text x="160" y="168" font-size="30" text-anchor="middle" fill="#111" font-family="Arial Black, Arial">MINI LOGO</text>
+</svg>

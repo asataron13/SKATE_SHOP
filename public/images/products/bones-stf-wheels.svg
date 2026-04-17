@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" rx="40" fill="#faf3dd"/>
+  <circle cx="160" cy="160" r="118" fill="#efe2bb" stroke="#6f5526" stroke-width="12"/>
+  <circle cx="160" cy="160" r="52" fill="#fff"/>
+  <circle cx="160" cy="160" r="28" fill="#d6a94b"/>
+  <text x="160" y="84" font-size="26" text-anchor="middle" fill="#6f5526" font-family="Arial Black, Arial">BONES STF</text>
+</svg>
